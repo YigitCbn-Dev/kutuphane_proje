@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "88511203672",
+    "project_id": "ravenlibrary-141a9",
+    "storage_bucket": "ravenlibrary-141a9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:88511203672:android:8778a10b0ec489096ffd2d",
+        "android_client_info": {
+          "package_name": "com.example.kutuphane_proje"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKK6kbh6OSH5ZSkvGgtEXCI5QvpnuAjFQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
